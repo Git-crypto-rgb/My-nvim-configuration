@@ -1,4 +1,4 @@
-# 🚀 Hardcore Neovim Configuration for Mathematics & LaTeX
+# 🚀  Neovim Configuration for Mathematics & LaTeX
 
 This is an optimized Neovim environment tailored for fast LaTeX typesetting and focused coding. Built on `lazy.nvim`, it features 
 an absolute separation of concerns, high speed snippet expansion, and a distraction-free vaporwave aesthetic.
@@ -25,8 +25,9 @@ The configuration follows a strictly modular architecture. `lazy.nvim` automatic
     ├── Markdown.lua         # Snippets for expansion in Markdown 
     ├── python.lua           # Snippets for python 
     └── tex.lua              # Highly customized LaTeX math snippets database
+```   
 
-🔌 Core Plugins & Usage
+## 🔌 Core Plugins & Usage
 lazy.nvim: The backbone plugin manager. It dynamically loads everything in the lua/plugins/ directory.
 
 nvim-cmp & LuaSnip: The ultimate autocomplete and snippet duo. Snippets are manually triggered (no autosnippets to prevent messy expansions). For example, typing mk + <Tab> expands to inline math $ $.
@@ -39,14 +40,12 @@ nvim-tree: A lightweight file explorer.
 
 coloescheme: Provides a low-saturation, dreamlike Vaporwave aesthetic to reduce eye strain during long sessions of mathematical derivations.
 
-⚙️ How to Add Custom Snippets
+## ⚙️ How to Add Custom Snippets
 All LaTeX snippets are centralized in my-snippets/tex.lua. To add a new mathematical symbol or environment, simply add a new s(...) block within the single return { ... } table.
-
----
 
 ### 🇨🇳 中文版
 
-```markdown
+
 # 🚀 为数学与 LaTeX 打造的 Neovim 配置
 
 这是一个 Neovim 配置文件。专为快速编写 LaTeX 以及无干扰沉浸式编码而生。基于 `lazy.nvim` 构建，拥有清晰架构、代码片段展开能力，以及梦幻般的低饱和度主题。
@@ -73,7 +72,9 @@ All LaTeX snippets are centralized in my-snippets/tex.lua. To add a new mathemat
     ├── Markdown.lua         # 
     ├── python.lua           #  
     └── tex.lua              # 专属 LaTeX 数学公式菜谱（唯一数据源）
-🔌 核心插件与极速工作流
+``` 
+
+## 🔌 核心插件与极速工作流
 lazy.nvim: 架构的主心骨。负责统筹全局，动态加载 lua/plugins/ 目录下的所有齿轮。
 
 nvim-cmp & LuaSnip: 补全与片段展开的终极双子星。
@@ -88,9 +89,7 @@ nvim-tree: 轻量级侧边栏文件管理器。
 
 colorscheme : 当前激活的 UI 色彩引擎。提供低饱和度、带有粉色晚霞般质感的梦幻色调，极大减轻长时间写作时的视觉疲劳。
 
-⚙️ 如何扩展公式库
+## ⚙️ 如何扩展公式库
 所有的 LaTeX 专属魔法都集中在 my-snippets/tex.lua 文件中。如需添加新的代数几何环境或自定义数论符号，只需在唯一的 return { ... } 列表中追加新的 s(...) 规则即可，系统将自动实现热重载。
 
-
----
 
